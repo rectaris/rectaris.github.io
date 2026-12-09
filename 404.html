@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>移転しました | 学マス関連ポータル</title>
+    <meta
+      name="description"
+      content="学マス関連ポータルは https://curiretas.com/gakumastool/ へ移転しました。"
+    />
+    <link rel="canonical" href="https://curiretas.com/gakumastool/" />
+    <meta
+      http-equiv="refresh"
+      content="0; url=https://curiretas.com/gakumastool/"
+    />
+    <script>
+      (function () {
+        var portal = "https://curiretas.com/gakumastool/";
+        var path = window.location.pathname || "/";
+        var target = portal;
+        if (path === "/timeline" || path.indexOf("/timeline/") === 0) {
+          target = portal + "timeline/";
+        } else if (
+          path === "/supportcard" ||
+          path.indexOf("/supportcard/") === 0
+        ) {
+          target = portal + "supportcard/";
+        }
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body>
+    <h1>移転しました</h1>
+    <p>
+      学マス関連ポータルは、次のアドレスへ移転しました。自動で移動しない場合は、リンクを押してください。
+    </p>
+    <p>
+      <a href="https://curiretas.com/gakumastool/">
+        https://curiretas.com/gakumastool/
+      </a>
+    </p>
+  </body>
+</html>
